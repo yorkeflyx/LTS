@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LTS | Robux</title>
+<title>LTS | Páginas web para tu negocio</title>
 <style>
 :root{--bg:#f4f4ef;--surface:#fff;--text:#111;--muted:#666660;--border:#deded6;--accent:#ffd400;--accent-text:#111;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d0d0d;--surface:#171717;--text:#f5f5f0;--muted:#9a9a92;--border:#2a2a2a;color-scheme:dark}}
@@ -21,23 +21,23 @@ h1 span{background:var(--accent);color:var(--accent-text);padding:0 8px;border-r
 .btn{display:inline-block;background:var(--accent);color:var(--accent-text);text-decoration:none;font-weight:800;padding:11px 20px;border-radius:10px;border:0;font-size:16px;cursor:pointer;font-family:inherit;text-align:center}
 .btn:active{transform:scale(.97)}
 .btn.sec{background:var(--surface);color:var(--text);border:2px solid var(--border)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-bottom:8px}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px 12px;text-align:center;display:flex;flex-direction:column;gap:2px}
-.rb{font-size:34px;font-weight:900;line-height:1.1}
-.un{color:var(--muted);font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
-.price{font-size:20px;font-weight:800;margin:6px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:8px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:21px}
+.rango{font-size:22px;font-weight:900}
+.card p{margin:0 0 8px;color:var(--muted);font-size:16px;flex:1}
+.card .btn{align-self:flex-start}
 .vista h2{font-size:26px;margin:36px 0 12px}
 .caja{background:var(--surface);border:2px solid var(--accent);border-radius:16px;padding:20px;text-align:center;margin-bottom:14px}
 .tel{display:block;font-size:clamp(30px,9vw,42px);font-weight:900;letter-spacing:.04em;color:var(--text);margin:8px 0}
 .caja a.red{color:var(--text);font-weight:800;font-size:20px}
 .chip{display:inline-block;background:var(--accent);color:var(--accent-text);font-weight:800;border-radius:99px;padding:4px 14px;margin-bottom:6px}
-#tyc{margin:44px 0 0;padding-top:8px;border-top:1px solid var(--border);color:var(--muted);font-size:15px}
+#tyc{color:var(--muted);font-size:15px}
 #tyc h2{color:var(--text);font-size:22px}
 #tyc li{margin-bottom:8px}#tyc b{color:var(--text)}
+#tyc .btn{margin-top:12px}
 footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 0 32px}
 .tl{display:block;color:var(--text);font-weight:800;font-size:17px;text-decoration:underline;margin-bottom:12px}
-#tyc{border-top:0;margin-top:0}
-#tyc .btn{margin-top:12px}
 #chat{position:fixed;inset:0;z-index:50;background:#fff;color:#111;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 #chat[hidden]{display:none}
 .ch{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #e5e5e0}
@@ -61,9 +61,9 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 0 32px}
   <div id="inicio" class="vista">
     <header>
       <span class="logo">LTS</span>
-      <h1>Hola, ¿te gustaría comprar Robux a <span>unos cuantos pesos menos</span>?</h1>
-      <p class="sub">Pues aquí en LTS vendemos Robux a unos pesitos menos que al precio normal de Roblox. <b>Elige tu paquete.</b></p>
-      <div class="aviso">El paquete se entrega después del pago. Si tienes dudas o algún problema, contacta al soporte.</div>
+      <h1>Hola, ¿quieres una página web para tu negocio <span>desde $50.000</span>?</h1>
+      <p class="sub">Aquí en LTS hacemos páginas para negocios: de presentación o con catálogo y pedidos por WhatsApp. <b>Elige tu paquete.</b></p>
+      <div class="aviso">Una página no te trae clientes: te ayuda a no perderlos. Primero el negocio, después la página.<br>Si tienes dudas, contacta al soporte.</div>
       <button class="btn sec" id="abrirSoporte" type="button">💬 Contactar al soporte</button>
     </header>
     <div class="grid" id="lista"></div>
@@ -74,30 +74,31 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 0 32px}
     <div class="caja">
       <span class="chip" id="paq"></span>
       <a class="tel" id="tel" target="_blank" rel="noopener"></a>
-      <div>Pago por Nequi o transferencia. El paquete se entrega después del pago.</div>
+      <div>Pago por Nequi o transferencia.</div>
     </div>
     <div class="caja">TikTok: <a class="red" id="tt" target="_blank" rel="noopener"></a></div>
-    <div class="caja">Cuando te llegue tu código, canjéalo aquí:<br><a class="red" href="https://www.roblox.com/redeem" target="_blank" rel="noopener">roblox.com/redeem</a><div style="color:var(--muted);font-size:15px;margin-top:6px">Entra con tu cuenta de Roblox y escribe el código. Nunca compartas tu contraseña.</div></div>
+    <div class="caja"><b>Para empezar, mándame:</b><br>el nombre de tu negocio, qué vendes, los colores que quieres, tu WhatsApp y tus fotos o logo (que sean tuyos).</div>
     <button class="btn sec" id="volver" type="button">← Volver a los paquetes</button>
   </div>
 
   <div id="terminos" class="vista" hidden>
-  <section id="tyc">
-    <h2>Términos y condiciones</h2>
-    <ol>
-      <li><b>Qué vendemos.</b> Paquetes de Robux que se entregan como código de tarjeta de regalo de Roblox. Tú lo canjeas en tu propia cuenta en roblox.com/redeem.</li>
-      <li><b>Pago.</b> Se paga por Nequi o transferencia al número de la página. El paquete se entrega solo después de confirmar el pago.</li>
-      <li><b>Entrega.</b> Se hace por WhatsApp, lo antes posible después de confirmar el pago. Mantén tu WhatsApp activo.</li>
-      <li><b>Tu cuenta es solo tuya.</b> Nunca pedimos contraseñas ni datos de acceso. Si alguien los pide a nombre de LTS, no los des.</li>
-      <li><b>Menores de edad.</b> Necesitan el permiso de su papá, mamá o tutor para comprar.</li>
-      <li><b>Problemas y devoluciones.</b> Si el código llega inválido o no se puede canjear, escríbenos con tu comprobante de pago y revisamos tu caso para reponerlo o devolver el dinero. Un código ya canjeado no tiene devolución.</li>
-      <li><b>Precios.</b> Pueden cambiar sin aviso. Vale el precio que ves al momento de tu pedido.</li>
-      <li><b>Sin afiliación.</b> LTS es una tienda independiente y no está afiliada a Roblox Corporation. Roblox y Robux son marcas de Roblox Corporation.</li>
-      <li><b>Contacto.</b> WhatsApp <span class="nt"></span> o TikTok @ltsshop67.</li>
-    </ol>
-    <p>Al comprar aceptas estos términos.</p>
-    <button class="btn" id="volverTyc" type="button">← Volver a la página principal</button>
-  </section>
+    <section id="tyc">
+      <h2>Términos y condiciones</h2>
+      <ol>
+        <li><b>Qué hacemos.</b> Páginas web para negocios: de presentación (landing) o con catálogo y pedidos por WhatsApp, según el paquete que elijas.</li>
+        <li><b>Precio.</b> Cada paquete tiene un rango de precio. El valor final se confirma por WhatsApp antes de empezar, según cuántas secciones o productos necesites.</li>
+        <li><b>Pago.</b> Se paga por Nequi o transferencia al número de la página: 50% para empezar y 50% al entregar.</li>
+        <li><b>Material.</b> Los textos, fotos y logos los envía el cliente y deben ser suyos o tener permiso para usarlos.</li>
+        <li><b>Entrega.</b> La página se entrega publicada con un enlace. El tiempo se acuerda por WhatsApp antes de empezar.</li>
+        <li><b>Cambios.</b> Después de entregar, cada cambio o actualización cuesta entre $20.000 y $40.000, según lo que sea.</li>
+        <li><b>Qué no incluye.</b> Dominio propio (.com), pagos en línea y chat con inteligencia artificial en vivo, salvo que se acuerde aparte.</li>
+        <li><b>Resultados.</b> Una página ayuda a que te encuentren y a no perder clientes, pero no garantiza ventas por sí sola.</li>
+        <li><b>Cancelaciones.</b> Si cancelas después de empezar el trabajo, el adelanto cubre lo que ya se hizo.</li>
+        <li><b>Contacto.</b> WhatsApp <span class="nt"></span> o TikTok @ltsshop67.</li>
+      </ol>
+      <p>Al pedir tu página aceptas estos términos.</p>
+      <button class="btn" id="volverTyc" type="button">← Volver a la página principal</button>
+    </section>
   </div>
   <footer><a href="#" class="tl" id="verTyc">Términos y condiciones</a>© <span id="anio"></span> Low Top Shop (LTS)</footer>
 </div>
@@ -116,10 +117,17 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:24px 0 32px}
 
 <script>
 const NUM = "3025572281", TT = "ltsshop67";
-const PAQ = [[10,637],[20,1150],[30,1670],[40,2190],[50,2500],[100,4300],[150,6500],[200,8100],[300,11800],[400,16000],[500,19000],[1000,35500],[1300,46000],[1500,55000],[2500,90000],[3000,107000],[4000,143000],[5000,178500],[7500,265000]];
+const PAQ = [
+  { n: "Landing básica", a: 50000, b: 70000, d: "Una sola sección, poco texto y botón de WhatsApp. Sin fotos." },
+  { n: "Landing completa", a: 80000, b: 120000, d: "Varias secciones, galería de fotos, mapa y los colores de tu marca." },
+  { n: "Catálogo básico", a: 138000, b: 200000, d: "Hasta 10 productos con pedidos por WhatsApp, en los colores de tu negocio." },
+  { n: "Catálogo completo", a: 250000, b: 350000, d: "Muchos productos, categorías, términos y condiciones, y chat de soporte con respuestas escritas." },
+  { n: "Cambios y actualizaciones", a: 20000, b: 40000, d: "Por cada cambio después de entregar tu página: textos, precios o fotos." }
+];
 const $ = function (id) { return document.getElementById(id); };
 const miles = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); };
 const pesos = function (n) { return "$" + miles(n); };
+const rango = function (p) { return pesos(p.a) + " a " + pesos(p.b); };
 const tel = NUM.replace(/(\d{3})(\d{3})(\d{4})/, "$1 $2 $3");
 const wa = function (t) { return "https://wa.me/57" + NUM + "?text=" + encodeURIComponent(t); };
 
@@ -133,23 +141,23 @@ function ver(id) {
   $("verTyc").hidden = id === "terminos";
   window.scrollTo(0, 0);
 }
-function comprar(r, p) {
-  $("paq").textContent = miles(r) + " Robux por " + pesos(p);
+function pedir(p) {
+  $("paq").textContent = p.n + " · " + rango(p);
   $("tel").textContent = tel;
-  $("tel").href = wa("Hola, quiero comprar el paquete de " + miles(r) + " Robux por " + pesos(p));
+  $("tel").href = wa("Hola, quiero pedir: " + p.n + " (" + rango(p) + ")");
   ver("pedido");
 }
 $("volver").onclick = function () { ver("inicio"); };
 $("volverTyc").onclick = function () { ver("inicio"); };
 $("verTyc").onclick = function (e) { e.preventDefault(); ver("terminos"); };
 
-PAQ.forEach(function (x) {
+PAQ.forEach(function (p) {
   const c = document.createElement("article");
   c.className = "card";
-  c.innerHTML = '<div class="rb">' + miles(x[0]) + '</div><div class="un">Robux</div><div class="price">' + pesos(x[1]) + "</div>";
+  c.innerHTML = "<h3>" + p.n + '</h3><div class="rango">' + rango(p) + "</div><p>" + p.d + "</p>";
   const b = document.createElement("button");
-  b.className = "btn"; b.type = "button"; b.textContent = "Comprar";
-  b.onclick = function () { comprar(x[0], x[1]); };
+  b.className = "btn"; b.type = "button"; b.textContent = "Pedir";
+  b.onclick = function () { pedir(p); };
   c.append(b);
   $("lista").append(c);
 });
@@ -157,24 +165,26 @@ PAQ.forEach(function (x) {
 /* ---------- Chat de soporte ---------- */
 $("av").innerHTML = '<svg viewBox="0 0 48 48" width="100%" height="100%"><circle cx="24" cy="24" r="24" fill="#111"/><rect x="11" y="16" width="26" height="20" rx="6" fill="#ffd400"/><circle cx="19" cy="26" r="3.2" fill="#111"/><circle cx="29" cy="26" r="3.2" fill="#111"/><rect x="19" y="31" width="10" height="2.4" rx="1.2" fill="#111"/><path d="M24 16v-5" stroke="#ffd400" stroke-width="2.4" stroke-linecap="round"/><circle cx="24" cy="9.5" r="2.6" fill="#ffd400"/></svg>';
 const msgs = $("msgs");
-const WA = '<a href="' + wa("Hola, necesito ayuda con mi pedido") + '" target="_blank" rel="noopener">escríbenos por WhatsApp</a>';
+const WA = '<a href="' + wa("Hola, necesito ayuda con mi página") + '" target="_blank" rel="noopener">escríbenos por WhatsApp</a>';
 const R = [
-  [/entreg|demor|tard|cuando llega|no me llego|no llego|recib|espera/, "El paquete se entrega por WhatsApp después de confirmar tu pago. Si ya pagaste y no te llega, " + WA + " con tu comprobante."],
-  [/codigo|canje|redeem|invalid|no funciona|usado/, "El código se canjea en roblox.com/redeem con tu cuenta. Si dice inválido o ya usado, " + WA + " con tu comprobante y revisamos tu caso."],
-  [/contrasena|clave|password|usuario|mi cuenta|datos/, "Nunca te pedimos contraseña ni datos de tu cuenta de Roblox. Si alguien te los pide a nombre de LTS, no se los des."],
-  [/pag|nequi|transfer|comprobante|deposit/, "El pago es por Nequi o transferencia al " + tel + ". El paquete se entrega después de confirmar el pago."],
-  [/precio|paquete|cuesta|vale|valor|barato|descuento/, "Tenemos paquetes desde 10 Robux (" + pesos(637) + ") hasta 7.500 Robux (" + pesos(265000) + "). Míralos en la página principal y toca Comprar en el que quieras."],
-  [/edad|menor|padre|madre|mama|papa|tutor/, "Si eres menor de edad necesitas el permiso de tu papá, mamá o tutor para comprar."],
-  [/termin|condicion|politica|reembols|devol/, "Los términos y condiciones están al final de la página. Si necesitas una devolución, " + WA + " con tu comprobante."],
-  [/estaf|reclam|queja|problema|robaron|engan/, "Lamento el problema. Para revisar tu caso, " + WA + " con tu comprobante de pago."],
+  [/cambio|actualiz|modific/, "Los cambios después de entregar tu página cuestan entre $20.000 y $40.000 cada uno, según lo que sea."],
+  [/precio|paquete|cuesta|vale|valor|barato|cobr/, "Landing: de $50.000 a $120.000. Catálogo: de $138.000 a $350.000. El precio final depende de cuántas secciones o productos necesites. Mira los paquetes y toca Pedir."],
+  [/landing|catalogo|incluye|que trae|que hacen/, "Landing: página de presentación con tus servicios y botón de WhatsApp. Catálogo: tus productos con precios y pedidos por WhatsApp. Cada paquete muestra qué incluye."],
+  [/pag|nequi|transfer|adelanto|anticipo|abono/, "El pago es por Nequi o transferencia al " + tel + ", normalmente 50% para empezar y 50% al entregar. Lo confirmamos por WhatsApp."],
+  [/foto|logo|enviar|necesito|material|informacion|empezar/, "Para empezar envíanos: nombre del negocio, qué vendes, precios, colores, tu WhatsApp y fotos o logo (que sean tuyos)."],
+  [/dominio|\.com|hosting|publica|link|enlace/, "Te entregamos la página publicada con un enlace. El dominio propio (.com) no está incluido; lo vemos aparte por WhatsApp."],
+  [/tiempo|demor|tard|cuando|dias|entrega/, "El tiempo depende del paquete. Lo acordamos contigo por WhatsApp antes de empezar."],
+  [/venta|cliente|garant|resultado/, "Una página ayuda a que te encuentren y a no perder clientes, pero no garantiza ventas por sí sola."],
+  [/termin|condicion|politica|cancel|devol/, "Los términos y condiciones están al final de la página. Para cancelar o aclarar algo, " + WA + "."],
+  [/estaf|reclam|queja|problema/, "Lamento el problema. Para revisar tu caso, " + WA + "."],
   [/tiktok|redes|instagram/, 'Nuestro TikTok es <a href="https://www.tiktok.com/@' + TT + '" target="_blank" rel="noopener">@' + TT + "</a>."],
   [/whatsapp|numero|telefono|humano|persona|asesor|hablar|contacto/, "Puedes hablar con nosotros por WhatsApp al " + tel + ": " + WA + "."],
-  [/^(hola|buenas|buenos|hey|ey|holi)/, "¡Hola! 👋 Puedo ayudarte con paquetes, pagos, entrega y problemas con tu pedido."]
+  [/^(hola|buenas|buenos|hey|ey|holi)/, "¡Hola! 👋 Puedo ayudarte con paquetes, precios, cambios y pedidos de páginas web."]
 ];
 function responder(t) {
   const s = t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   for (let i = 0; i < R.length; i++) { if (R[i][0].test(s)) return R[i][1]; }
-  return "Solo puedo ayudarte con temas de la tienda LTS: paquetes, pagos, entrega, códigos y problemas con tu pedido. Para otra cosa, " + WA + ".";
+  return "Solo puedo ayudarte con temas de la tienda LTS: paquetes, precios, pagos, cambios y pedidos de páginas web. Para otra cosa, " + WA + ".";
 }
 function burbuja(contenido, yo) {
   const d = document.createElement("div");
@@ -189,7 +199,7 @@ function enviar(t) {
   burbuja(t, true);
   setTimeout(function () { burbuja(responder(t), false); }, 500);
 }
-["Paquetes y precios", "¿Cómo pago?", "No me llegó", "Código no funciona"].forEach(function (q) {
+["Paquetes y precios", "¿Qué necesito enviar?", "¿Cómo pago?", "Cambios"].forEach(function (q) {
   const b = document.createElement("button");
   b.type = "button"; b.textContent = q;
   b.onclick = function () { enviar(q); };
